@@ -19,4 +19,5 @@ $ make && ./main
 ## TODO
 
 - [x] Insertion
+    - [ ] Dup-less insertion
 - [ ] Deletion
